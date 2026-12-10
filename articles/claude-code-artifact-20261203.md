@@ -170,9 +170,6 @@ flowchart LR
 
 もしClaudeに同じことを何度も聞かれてモヤっとしているなら、まずはClaudeの提案を決まったことと分けて書いてもらうところからでも、ぜひ試してみてください！
 
-最後まで読んでいただき、ありがとうございました。
-
-
 ## 参考
 
 - [アーティファクト - Claude Codeドキュメント](https://code.claude.com/docs/ja/artifacts)
