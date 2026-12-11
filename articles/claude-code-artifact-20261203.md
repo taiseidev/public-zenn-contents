@@ -3,7 +3,8 @@ title: "Claude Codeのアウトプットがしんどいので、アーティフ�
 emoji: "🗂️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["claudecode", "claude", "ai", "productivity", "jira"]
-published: false
+published: true
+published_at: "2026-12-14 06:55"
 publication_name: "kubell"
 ---
 この記事はkubell Advent Calendar 2026シリーズ1の14日目です。
